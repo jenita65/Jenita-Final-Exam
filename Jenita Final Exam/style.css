@@ -1,0 +1,307 @@
+
+/* first */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    font-family: Georgia, serif;
+    font-size: 8px;
+    color: #172b55;
+    margin: 8px;
+}
+
+/* main */
+.container {
+    width: 425px;
+    margin: 30px auto;
+    padding: 3px;
+    background-color: #d8e6f8;
+    border: 2px solid #ff5555;
+    border-radius: 9px;
+}
+
+/* HEADER */
+.container h1 {
+    width: 100%;
+    height: 33px;
+    margin: 0;
+    padding: 5px 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    background-color: #83c9f3;
+    color: #e45b5b;
+
+    font-family: 'Sixtyfour Convergence', sans-serif;
+    font-size: 19px;
+    border-radius: 5px;
+    text-decoration: underline;
+}
+
+/* NAME AND MAJOR */
+.top {
+    height: 29px;
+    padding: 5px;
+    background-color: #fff3c4;
+
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.top input {
+    width: 65px;
+    height: 14px;
+    font-size: 8px;
+    padding: 1px 3px;
+}
+
+.top button {
+    background-color: #2196e8;
+    color: white;
+    border: none;
+    padding: 5px 9px;
+    border-radius: 5px;
+    font-size: 7px;
+    white-space: nowrap;
+}
+
+/* SURVEY TITLE */
+.heading {
+    height: 72px;
+    background-color: #d8e6f8;
+    text-align: center;
+    padding: 5px;
+}
+
+.heading h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    letter-spacing: 10px;
+    color: #172b55;
+    margin: 0;
+    text-decoration: underline;
+}
+
+.heading p {
+    font-family: 'Qwigley', cursive;
+    font-size: 15px;
+    color: #172b55;
+    margin: 0;
+}
+
+/* FIELDSETS */
+fieldset {
+    margin: 7px 2px;
+    padding: 9px 8px;
+    border-radius: 7px;
+    color: #172b55;
+}
+
+/* YOUR DETAILS */
+.details {
+    min-height: 78px;
+    height: auto;
+    background-color: #e0f7df;
+    border: 2px solid green;
+    box-shadow: 2px 3px 5px gray;
+}
+
+.details legend {
+    background-color: green;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.details input[type="email"] {
+    width: 65px;
+    height: 13px;
+    font-size: 7px;
+    padding: 1px 2px;
+}
+
+.details select {
+    width: 43px;
+    height: 14px;
+    font-size: 7px;
+    padding: 0;
+    color: #172b55;
+}
+
+.details div {
+    margin: 3px 0;
+    line-height: 12px;
+}
+
+/* QUESTIONS */
+.questions {
+    min-height: 155px;
+    height: auto;
+    background-color: #fff0df;
+    border: 2px solid orange;
+    box-shadow: 2px 3px 5px gray;
+}
+
+.questions legend {
+    background-color: orange;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.questions p {
+    color: #172b55;
+    font-size: 8px;
+    font-weight: bold;
+    margin: 5px 0;
+    line-height: 10px;
+}
+
+/* SEMESTER QUESTION */
+.questions .question-row {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 2px 0 5px;
+}
+
+.questions .question-row strong {
+    font-size: 8px;
+}
+
+.questions select {
+    width: 40px;
+    height: 14px;
+    font-size: 7px;
+    padding: 0;
+    color: #172b55;
+}
+
+.questions input[type="checkbox"],
+.questions input[type="radio"] {
+    width: 9px;
+    height: 9px;
+    vertical-align: middle;
+    accent-color: #172b55;
+}
+
+/* TUESDAY AND WEDNESDAY */
+.questions .red-day {
+    color: #cc3333;
+}
+
+.questions textarea {
+    display: block;
+    width: 185px;
+    height: 36px;
+    border-radius: 5px;
+    resize: both;
+    font-family: Georgia, serif;
+    font-size: 8px;
+    padding: 3px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    font-family: Georgia, serif;
+    color: #172b55;
+}
+
+.bottom {
+    height: 22px;
+    background-color: #d8e6f8;
+    padding: 6px 2px;
+}
+
+.bottom a {
+    color: blue;
+    font-weight: bold;
+}
+
+
+.submit {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    margin: 5px 2px;
+    border-radius: 6px;
+    font-size: 8px;
+    cursor: pointer;
+}
+
+@media (max-width: 450px) {
+    .container {
+        width: 100%;
+    }
+
+    .top {
+        gap: 3px;
+    }
+
+    .top input {
+        min-width: 0;
+    }
+}
+
+#summary-container {
+    margin-top: 15px;
+}
+
+.summary-box {
+    border-top: 2px solid #172b55;
+    background-color: #d8e6f8;
+    border-radius: 8px;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.summary-heading {
+    text-align: center;
+    background-color: #d8e6f8;
+    padding: 10px 0;
+}
+
+.summary-title {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+    color: #172b55;
+    margin: 0;
+    font-weight: bold;
+}
+
+.summary-content {
+    font-family: Georgia, serif;
+    font-size: 10px;
+    color: #172b55;
+    line-height: 14px;
+    padding: 8px;
+}
+
+.summary-content p {
+    margin: 4px 0;
+}
+
+.bonus-msg {
+    color: #172b55;
+    font-size: 10px;
+    font-weight: bold;
+    margin-bottom: 8px !important;
+}
+
+.success-msg {
+    color: #172b55;
+    font-size: 10px;
+    margin-top: 8px !important;
+}

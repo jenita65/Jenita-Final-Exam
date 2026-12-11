@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Sixtyfour+Convergence&family=Qwigley&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+    <h1 id="top">CSS Project</h1>
+
+    <div class="top">
+        Name: <input type="text" id="input-name">
+        Major: <input type="text" id="input-major">
+        <button type="button">Submit your information</button>
+    </div>
+
+    <div class="heading">
+        <h2>Survey Form</h2>
+        <p>Please fill this form as best as you can! Following all the CSS rules. Thank you so much.GBU as always.</p>
+    </div>
+
+    <form>
+        <fieldset class="details">
+            <legend>Your Details:</legend>
+            Email: <input type="email" id="input-email">
+            <br><br>
+            Gender:
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Male"> Male
+            <br><br>
+            Grade:
+            <select id="grade-select">
+                <option>Freshman</option>
+                <option>Sophomore</option>
+                <option>Junior</option>
+                <option>Senior</option>
+            </select>
+    
+        </fieldset>
+
+        <fieldset class="questions">
+            <legend>Questions:</legend>
+            <div class="question-row">
+                <strong>How is your semester going?</strong>
+                <select id="semester-select">
+                    <option>Best</option>
+                    <option>Good</option>
+                    <option>Average</option>
+                    <option>Poor</option>
+                </select>
+            </div>
+
+            <p>What class are you struggling with?</p>
+            <input type="checkbox" value="Web"> Web
+            <input type="checkbox" value="Python"> Python
+            <input type="checkbox" value="English"> English
+            <input type="checkbox" value="Math"> Math
+
+            <p>What day do you like the most?</p>
+            <input type="radio" name="day"> Monday
+            <input type="radio" name="day"> <span class="red-day">Tuesday</span>
+            <input type="radio" name="day"> <span class="red-day">Wednesday</span>
+            <input type="radio" name="day"> Thursday
+            <input type="radio" name="day"> Friday
+
+            <p>Comments</p>
+            <textarea id="comments-box"></textarea>
+
+            
+            <div style="margin-top: 8px; line-height: 14px;">
+                <div id="char-counter">Characters typed: 0</div>
+                <div id="day-output"></div>
+                <div id="subject-output"></div>
+            </div>
+        </fieldset>
+
+        <div class="bottom">
+            <a href="#top">Go to the Top</a>
+        </div>
+
+        <button type="submit" class="submit">Submit review</button>
+    </form>
+
+    
+    <div id="summary-container"></div>
+
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
